@@ -4,5 +4,6 @@ weight: 4
 header_menu: true
 ---
 
-Um unsere aktuelle Belegung anzuzeigen, klicken Sie bitte hier:
-[Belegung anzeigen](https://tportal.tomas.travel/Langenargen-SBO/ukv/calendar/FIT00020070659245446)
+Leider funktioniert unser Belegungsplan aktuell nicht. Gerne können sie über die Gemeinde Langenargen, über uns per Email oder unter
+https://www.tourismus-langenargen.de/planen-buchen/uebernachten
+Die Belegung anfragen.
